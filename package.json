@@ -18,12 +18,12 @@
     "postinstall": "cd apps/web && npm install --legacy-peer-deps"
   },
   "dependencies": {
-    "electron-updater": "^6.1.0",
+    "electron-updater": "^6.8.11",
     "electron-store": "^8.1.0"
   },
   "devDependencies": {
     "electron": "^42.11.16",
     "electron-builder": "^26.18.0",
-    "esbuild": "^0.20.0"
+    "esbuild": "^0.28.1"
   }
 }
